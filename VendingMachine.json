@@ -1,0 +1,10 @@
+{
+  "schema_version": 3,
+  "cash": 0.0,
+  "cash_inventory": {
+    "ones": 0,
+    "fives": 0,
+    "quarters": 0
+  },
+  "products": []
+}
